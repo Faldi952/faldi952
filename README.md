@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Faldi Suhandhani 👋</h1>
 
 <h3 align="center">
-  Data Science Student | Data Analyst | Fullstack
+  Data Science Student | Data Analyst | Full-Stack Developer
 </h3>
 
 <p align="center">
