@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Faldi Suhandhani 👋</h1>
 
 <h3 align="center">
-  Data Science Student | Data Analyst | Software Developer
+  Data Science Student | Data Analyst | Fullstack
 </h3>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Faldi Suhandhani**, a Data Science student at Universitas Pakuan, Indonesia.
+Hello! I'm **Faldi Suhandhani**, a Data Science student at Universitas Terbuka, Indonesia.
 
 I'm passionate about technology, data analysis, programming, and building digital solutions to solve real-world problems.
 
